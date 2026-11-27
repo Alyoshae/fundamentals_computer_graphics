@@ -17,7 +17,7 @@ class vec3{
         vec3& operator*=(double);
         vec3& operator/=(double); 
         //Magnitud al cuadrado y magnitud 
-        double mag_cuad() const{return(v[0]*v[0]+v[1]*v[1]+v[2]*v[2]);}
+        double mag_cuad() const{return(v[0]*v[0])+(v[1]*v[1])+(v[2]*v[2]);}
         double mag() const{return(std::sqrt(mag_cuad()));}
         //corchetes
         double operator[](int i) const {return(v[i]);}
@@ -78,7 +78,7 @@ inline vec3 operator/(const vec3& v, double e){
 }
 
 inline double dot(const vec3& u, const vec3& v){
-    return(u.v[0]*v.v[0]+u.v[1]*v.v[1]+u.v[2]*v.v[2]);
+    return(u.v[0]*v.v[0]+(u.v[1]*v.v[1])+(u.v[2]*v.v[2]));
 }
 
 inline vec3 cruz(const vec3& u, const vec3& v) {
